@@ -1,27 +1,50 @@
 ChromeLazyRestoreHook: initializer entered; preparing TabModel detours.
-ChromeLazyRestoreHook: chrome_base=00007FFA1EB10000 OnAdded RVA=0x750120 GetContents RVA=0x498FEA0 GetIndexOfWebContents RVA=0x453140
+ChromeLazyRestoreHook: chrome_base=00007FFA1EB10000 OnAdded RVA=0x750120 GetContents RVA=0x498FEA0 GetIndexOfWebContents RVA=0x453140 AddRestoredTab RVA=0xE4E40D0
 ChromeLazyRestoreHook: installing OnAddedToModel detour.
 ChromeLazyRestoreHook: installed TabModel::OnAddedToModel trampoline.
-ChromeLazyRestoreHook: installing TabInterface-identity GetIndexOfWebContents detour.
-ChromeLazyRestoreHook: installed TabInterface-identity GetIndexOfWebContents detour.
+ChromeLazyRestoreHook: GetIndexOfWebContents identity detour FORCE-DISABLED; original Chrome implementation remains active.
+ChromeLazyRestoreHook: installing chrome::AddRestoredTab pass-through trace hook.
+ChromeLazyRestoreHook: installed chrome::AddRestoredTab pass-through trace hook.
 ChromeLazyRestoreHook: GetContents tracing disabled (set CLR_TRACE_GETCONTENTS=1 to enable).
-ChromeLazyRestoreHook: OnAddedToModel calls=1 tab=0000671C068A8E00 model=0000671C03038820
-ChromeLazyRestoreHook: identity GetIndexOfWebContents calls=1 direct=1 index=0 model=0000671C03038820 contents=0000671C04A4C400 tab=0000671C068A8E00
-ChromeLazyRestoreHook: identity GetIndexOfWebContents calls=2 direct=2 index=0 model=0000671C03038820 contents=0000671C04A4C400 tab=0000671C068A8E00
-ChromeLazyRestoreHook: identity GetIndexOfWebContents calls=3 direct=3 index=0 model=0000671C03038820 contents=0000671C04A4C400 tab=0000671C068A8E00
-ChromeLazyRestoreHook: identity GetIndexOfWebContents calls=4 direct=4 index=0 model=0000671C03038820 contents=0000671C04A4C400 tab=0000671C068A8E00
-ChromeLazyRestoreHook: identity GetIndexOfWebContents calls=5 direct=5 index=0 model=0000671C03038820 contents=0000671C04A4C400 tab=0000671C068A8E00
-ChromeLazyRestoreHook: identity GetIndexOfWebContents calls=6 direct=6 index=0 model=0000671C03038820 contents=0000671C04A4C400 tab=0000671C068A8E00
-ChromeLazyRestoreHook: identity GetIndexOfWebContents calls=7 direct=7 index=0 model=0000671C03038820 contents=0000671C04A4C400 tab=0000671C068A8E00
-ChromeLazyRestoreHook: identity GetIndexOfWebContents calls=8 direct=8 index=0 model=0000671C03038820 contents=0000671C04A4C400 tab=0000671C068A8E00
-ChromeLazyRestoreHook: OnAddedToModel calls=256 tab=0000671C2DAFC380 model=0000671C03038820
-ChromeLazyRestoreHook: OnAddedToModel calls=512 tab=0000671C334F2900 model=0000671C03038820
-ChromeLazyRestoreHook: OnAddedToModel calls=768 tab=0000671C395E9400 model=0000671C03038820
-ChromeLazyRestoreHook: OnAddedToModel calls=1024 tab=0000671C3FB27100 model=0000671C03038820
-ChromeLazyRestoreHook: OnAddedToModel calls=1280 tab=0000671C46023480 model=0000671C03038820
-ChromeLazyRestoreHook: OnAddedToModel calls=1536 tab=0000671C4C31A200 model=0000671C03038820
-ChromeLazyRestoreHook: OnAddedToModel calls=1792 tab=0000671C52B4DC00 model=0000671C03038820
-ChromeLazyRestoreHook: OnAddedToModel calls=2048 tab=0000671C59321880 model=0000671C03038820
-ChromeLazyRestoreHook: identity GetIndexOfWebContents calls=4096 direct=4096 index=1987 model=0000671C03038820 contents=0000671C579F1800 tab=0000671C57A98A80
-ChromeLazyRestoreHook: identity GetIndexOfWebContents calls=8192 direct=8192 index=633 model=0000671C03038820 contents=0000671C362DC200 tab=0000671C36316200
-ChromeLazyRestoreHook: identity GetIndexOfWebContents calls=12288 direct=12288 index=1600 model=0000671C03038820 contents=0000671C4DF28200 tab=0000671C4DF71180
+ChromeLazyRestoreHook: AddRestoredTab calls=1 caller=00007FFA27552E8D caller_rva=0x8A42E8D browser=000048D40096C700 navigations_arg=000000CE0D7FD8E8 tab_index=0 selected_navigation=0 select=0 pin=0 from_session_restore=1
+ChromeLazyRestoreHook: OnAddedToModel calls=1 tab=000048D40873D780 model=000048D400161CA0
+ChromeLazyRestoreHook: AddRestoredTab calls=2 caller=00007FFA27552E8D caller_rva=0x8A42E8D browser=000048D40096C700 navigations_arg=000000CE0D7FD8E8 tab_index=1 selected_navigation=0 select=0 pin=0 from_session_restore=1
+ChromeLazyRestoreHook: AddRestoredTab calls=3 caller=00007FFA27552E8D caller_rva=0x8A42E8D browser=000048D40096C700 navigations_arg=000000CE0D7FD8E8 tab_index=2 selected_navigation=0 select=0 pin=0 from_session_restore=1
+ChromeLazyRestoreHook: AddRestoredTab calls=4 caller=00007FFA27552E8D caller_rva=0x8A42E8D browser=000048D40096C700 navigations_arg=000000CE0D7FD8E8 tab_index=3 selected_navigation=0 select=0 pin=0 from_session_restore=1
+ChromeLazyRestoreHook: AddRestoredTab calls=5 caller=00007FFA27552E8D caller_rva=0x8A42E8D browser=000048D40096C700 navigations_arg=000000CE0D7FD8E8 tab_index=4 selected_navigation=0 select=0 pin=0 from_session_restore=1
+ChromeLazyRestoreHook: AddRestoredTab calls=6 caller=00007FFA27552E8D caller_rva=0x8A42E8D browser=000048D40096C700 navigations_arg=000000CE0D7FD8E8 tab_index=5 selected_navigation=0 select=0 pin=0 from_session_restore=1
+ChromeLazyRestoreHook: AddRestoredTab calls=7 caller=00007FFA27552E8D caller_rva=0x8A42E8D browser=000048D40096C700 navigations_arg=000000CE0D7FD8E8 tab_index=6 selected_navigation=3 select=0 pin=0 from_session_restore=1
+ChromeLazyRestoreHook: AddRestoredTab calls=8 caller=00007FFA27552E8D caller_rva=0x8A42E8D browser=000048D40096C700 navigations_arg=000000CE0D7FD8E8 tab_index=7 selected_navigation=2 select=0 pin=0 from_session_restore=1
+ChromeLazyRestoreHook: AddRestoredTab calls=9 caller=00007FFA27552E8D caller_rva=0x8A42E8D browser=000048D40096C700 navigations_arg=000000CE0D7FD8E8 tab_index=8 selected_navigation=0 select=0 pin=0 from_session_restore=1
+ChromeLazyRestoreHook: AddRestoredTab calls=10 caller=00007FFA27552E8D caller_rva=0x8A42E8D browser=000048D40096C700 navigations_arg=000000CE0D7FD8E8 tab_index=9 selected_navigation=1 select=0 pin=0 from_session_restore=1
+ChromeLazyRestoreHook: AddRestoredTab calls=11 caller=00007FFA27552E8D caller_rva=0x8A42E8D browser=000048D40096C700 navigations_arg=000000CE0D7FD8E8 tab_index=10 selected_navigation=6 select=0 pin=0 from_session_restore=1
+ChromeLazyRestoreHook: AddRestoredTab calls=12 caller=00007FFA27552E8D caller_rva=0x8A42E8D browser=000048D40096C700 navigations_arg=000000CE0D7FD8E8 tab_index=11 selected_navigation=6 select=0 pin=0 from_session_restore=1
+ChromeLazyRestoreHook: AddRestoredTab calls=13 caller=00007FFA27552E8D caller_rva=0x8A42E8D browser=000048D40096C700 navigations_arg=000000CE0D7FD8E8 tab_index=12 selected_navigation=4 select=0 pin=0 from_session_restore=1
+ChromeLazyRestoreHook: AddRestoredTab calls=14 caller=00007FFA27552E8D caller_rva=0x8A42E8D browser=000048D40096C700 navigations_arg=000000CE0D7FD8E8 tab_index=13 selected_navigation=6 select=0 pin=0 from_session_restore=1
+ChromeLazyRestoreHook: AddRestoredTab calls=15 caller=00007FFA27552E8D caller_rva=0x8A42E8D browser=000048D40096C700 navigations_arg=000000CE0D7FD8E8 tab_index=14 selected_navigation=1 select=0 pin=0 from_session_restore=1
+ChromeLazyRestoreHook: AddRestoredTab calls=16 caller=00007FFA27552E8D caller_rva=0x8A42E8D browser=000048D40096C700 navigations_arg=000000CE0D7FD8E8 tab_index=15 selected_navigation=0 select=0 pin=0 from_session_restore=1
+ChromeLazyRestoreHook: AddRestoredTab calls=128 caller=00007FFA27552E8D caller_rva=0x8A42E8D browser=000048D40096C700 navigations_arg=000000CE0D7FD8E8 tab_index=127 selected_navigation=0 select=0 pin=0 from_session_restore=1
+ChromeLazyRestoreHook: AddRestoredTab calls=256 caller=00007FFA27552E8D caller_rva=0x8A42E8D browser=000048D40096C700 navigations_arg=000000CE0D7FD8E8 tab_index=255 selected_navigation=0 select=0 pin=0 from_session_restore=1
+ChromeLazyRestoreHook: OnAddedToModel calls=256 tab=000048D41D720380 model=000048D400161CA0
+ChromeLazyRestoreHook: AddRestoredTab calls=384 caller=00007FFA27552E8D caller_rva=0x8A42E8D browser=000048D40096C700 navigations_arg=000000CE0D7FD8E8 tab_index=383 selected_navigation=1 select=0 pin=0 from_session_restore=1
+ChromeLazyRestoreHook: AddRestoredTab calls=512 caller=00007FFA27552E8D caller_rva=0x8A42E8D browser=000048D40096C700 navigations_arg=000000CE0D7FD8E8 tab_index=511 selected_navigation=1 select=0 pin=0 from_session_restore=1
+ChromeLazyRestoreHook: OnAddedToModel calls=512 tab=000048D4240A9C00 model=000048D400161CA0
+ChromeLazyRestoreHook: AddRestoredTab calls=640 caller=00007FFA27552E8D caller_rva=0x8A42E8D browser=000048D40096C700 navigations_arg=000000CE0D7FD8E8 tab_index=639 selected_navigation=0 select=0 pin=0 from_session_restore=1
+ChromeLazyRestoreHook: AddRestoredTab calls=768 caller=00007FFA27552E8D caller_rva=0x8A42E8D browser=000048D40096C700 navigations_arg=000000CE0D7FD8E8 tab_index=767 selected_navigation=0 select=0 pin=0 from_session_restore=1
+ChromeLazyRestoreHook: OnAddedToModel calls=768 tab=000048D42A9D7F00 model=000048D400161CA0
+ChromeLazyRestoreHook: AddRestoredTab calls=896 caller=00007FFA27552E8D caller_rva=0x8A42E8D browser=000048D40096C700 navigations_arg=000000CE0D7FD8E8 tab_index=895 selected_navigation=6 select=0 pin=0 from_session_restore=1
+ChromeLazyRestoreHook: AddRestoredTab calls=1024 caller=00007FFA27552E8D caller_rva=0x8A42E8D browser=000048D40096C700 navigations_arg=000000CE0D7FD8E8 tab_index=1023 selected_navigation=0 select=0 pin=0 from_session_restore=1
+ChromeLazyRestoreHook: OnAddedToModel calls=1024 tab=000048D42BB68280 model=000048D400161CA0
+ChromeLazyRestoreHook: AddRestoredTab calls=1152 caller=00007FFA27552E8D caller_rva=0x8A42E8D browser=000048D40096C700 navigations_arg=000000CE0D7FD8E8 tab_index=1151 selected_navigation=0 select=0 pin=0 from_session_restore=1
+ChromeLazyRestoreHook: AddRestoredTab calls=1280 caller=00007FFA27552E8D caller_rva=0x8A42E8D browser=000048D40096C700 navigations_arg=000000CE0D7FD8E8 tab_index=1279 selected_navigation=0 select=0 pin=0 from_session_restore=1
+ChromeLazyRestoreHook: OnAddedToModel calls=1280 tab=000048D437E7DB00 model=000048D400161CA0
+ChromeLazyRestoreHook: AddRestoredTab calls=1408 caller=00007FFA27552E8D caller_rva=0x8A42E8D browser=000048D40096C700 navigations_arg=000000CE0D7FD8E8 tab_index=1407 selected_navigation=0 select=0 pin=0 from_session_restore=1
+ChromeLazyRestoreHook: AddRestoredTab calls=1536 caller=00007FFA27552E8D caller_rva=0x8A42E8D browser=000048D40096C700 navigations_arg=000000CE0D7FD8E8 tab_index=1535 selected_navigation=0 select=0 pin=0 from_session_restore=1
+ChromeLazyRestoreHook: OnAddedToModel calls=1536 tab=000048D43E5CBF00 model=000048D400161CA0
+ChromeLazyRestoreHook: AddRestoredTab calls=1664 caller=00007FFA27552E8D caller_rva=0x8A42E8D browser=000048D40096C700 navigations_arg=000000CE0D7FD8E8 tab_index=1663 selected_navigation=5 select=0 pin=0 from_session_restore=1
+ChromeLazyRestoreHook: AddRestoredTab calls=1792 caller=00007FFA27552E8D caller_rva=0x8A42E8D browser=000048D40096C700 navigations_arg=000000CE0D7FD8E8 tab_index=1791 selected_navigation=1 select=0 pin=0 from_session_restore=1
+ChromeLazyRestoreHook: OnAddedToModel calls=1792 tab=000048D444E16C80 model=000048D400161CA0
+ChromeLazyRestoreHook: AddRestoredTab calls=1920 caller=00007FFA27552E8D caller_rva=0x8A42E8D browser=000048D40096C700 navigations_arg=000000CE0D7FD8E8 tab_index=1919 selected_navigation=0 select=0 pin=0 from_session_restore=1
+ChromeLazyRestoreHook: AddRestoredTab calls=2048 caller=00007FFA27552E8D caller_rva=0x8A42E8D browser=000048D40096C700 navigations_arg=000000CE0D7FD8E8 tab_index=2047 selected_navigation=0 select=0 pin=0 from_session_restore=1
+ChromeLazyRestoreHook: OnAddedToModel calls=2048 tab=000048D44BB0D400 model=000048D400161CA0
+ChromeLazyRestoreHook: AddRestoredTab calls=2176 caller=00007FFA27552E8D caller_rva=0x8A42E8D browser=000048D40096C700 navigations_arg=000000CE0D7FD8E8 tab_index=2175 selected_navigation=0 select=0 pin=0 from_session_restore=1
